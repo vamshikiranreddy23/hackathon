@@ -1,0 +1,166 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#08122c,#020617);
+  color:white;
+  min-height:100vh;
+}
+
+/* HEADER */
+.topbar{
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  padding:20px 40px;
+  position:relative;
+  background:rgba(0,0,0,0.4);
+}
+
+.center-title{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+}
+
+.topbar button{
+  background:linear-gradient(90deg,#7c7cff,#3dd5ff);
+  border:none;
+  padding:10px 25px;
+  border-radius:20px;
+  color:white;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:center;
+  margin-top:100px;
+}
+
+.card{
+  padding:35px 60px;
+  border-radius:15px;
+  text-align:center;
+}
+
+.glass{
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(12px);
+}
+
+/* STATS */
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:100px;
+  margin-top:80px;
+}
+
+.stat span{
+  opacity:0.7;
+}
+
+/* SKILLS */
+.skills{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:100px;
+}
+
+.skill{
+  background:#020617;
+  padding:25px 40px;
+  border-radius:12px;
+  text-align:center;
+  width:200px;
+}
+
+.skill span{
+  font-size:12px;
+  opacity:0.6;
+}
+
+.skill.active{
+  background:linear-gradient(135deg,#7c7cff,#3dd5ff);
+}
+
+/* MODULES */
+.modules{
+  text-align:center;
+  margin-top:120px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,260px);
+  gap:30px;
+  justify-content:center;
+}
+
+.module{
+  background:#020617;
+  padding:25px;
+  border-radius:12px;
+}
+
+.module.active{
+  background:linear-gradient(135deg,#7c7cff,#3dd5ff);
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  margin-top:80px;
+  padding:20px;
+  opacity:0.6;
+}
+
+/* CENTER PAGE */
+.center{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+/* GRADIENT PAGE */
+.gradient{
+  background:linear-gradient(135deg,#6d7cff,#2dd4bf);
+}
+
+/* WHITE CARD */
+.white{
+  background:white;
+  color:black;
+}
+
+/* LOADER */
+.loader{
+  width:45px;
+  height:45px;
+  border:4px solid rgba(255,255,255,0.2);
+  border-top:4px solid #3dd5ff;
+  border-radius:50%;
+  margin:auto;
+  margin-bottom:20px;
+  animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+  100%{transform:rotate(360deg);}
+}
+
+.skip{
+  display:block;
+  margin-top:10px;
+  color:#7c7cff;
+  text-decoration:none;
+}
